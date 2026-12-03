@@ -1,9 +1,9 @@
 {
-  "versionCode": 347,
-  "versionName": "1.1.347",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.347.apk",
-  "prevVersionCode": 346,
-  "prevVersionName": "1.1.346",
-  "prevApkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.346.apk",
-  "releaseNotes": "Canlı TV'de Sinema kategorisi ile Canlı Maç Kanalları'ndaki Zeus Spor ve Papazspor kaldırıldı; CanliDizi Server'a siteyi uygulama içinde açan giriş eklendi."
+  "versionCode": 349,
+  "versionName": "1.1.349",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.349.apk",
+  "prevVersionCode": 348,
+  "prevVersionName": "1.1.348",
+  "prevApkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.348.apk",
+  "releaseNotes": "Filmxy menüsüne IMDb türlerine göre film listeleyen GENRES kategorisi eklendi."
 }
