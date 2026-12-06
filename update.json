@@ -1,9 +1,9 @@
 {
-  "versionCode": 357,
-  "versionName": "1.1.357",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.357.apk",
-  "prevVersionCode": 356,
-  "prevVersionName": "1.1.356",
-  "prevApkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.356.apk",
-  "releaseNotes": "Filmxy GENRES, IMDb'ye ulaşılamadığında da paket içindeki hazır listeyle dolu kalıyor ve diziler doğru oynatıcıda açılıyor."
+  "versionCode": 360,
+  "versionName": "1.1.360",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.360.apk",
+  "prevVersionCode": 359,
+  "prevVersionName": "1.1.359",
+  "prevApkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.359.apk",
+  "releaseNotes": "Zeus Spor Canlı TV'ye eklendi, Dizi Alanı'nda 7/24 en üste alındı ve güncelleme düğmeleri yeşil/kırmızı renklendirildi."
 }
