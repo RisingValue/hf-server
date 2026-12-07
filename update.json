@@ -1,9 +1,9 @@
 {
-  "versionCode": 361,
-  "versionName": "1.1.361",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.361.apk",
-  "prevVersionCode": 360,
-  "prevVersionName": "1.1.360",
-  "prevApkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.360.apk",
-  "releaseNotes": "Dizi bölümleri ve filmlerde izlenme durumu eklendi: bitenler yeşil tik, yarım kalanlar turuncu nokta ile işaretleniyor."
+  "versionCode": 362,
+  "versionName": "1.1.362",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.362.apk",
+  "prevVersionCode": 361,
+  "prevVersionName": "1.1.361",
+  "prevApkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.361.apk",
+  "releaseNotes": "Fire TV kurulumu için paket imzası güçlendirildi ve güncelleme artık sistem kurulum oturumuyla açılıyor."
 }
