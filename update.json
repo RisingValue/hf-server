@@ -1,9 +1,9 @@
 {
-  "versionCode": 360,
-  "versionName": "1.1.360",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.360.apk",
-  "prevVersionCode": 359,
-  "prevVersionName": "1.1.359",
-  "prevApkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.359.apk",
-  "releaseNotes": "Zeus Spor Canlı TV'ye eklendi, Dizi Alanı'nda 7/24 en üste alındı ve güncelleme düğmeleri yeşil/kırmızı renklendirildi."
+  "versionCode": 361,
+  "versionName": "1.1.361",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.361.apk",
+  "prevVersionCode": 360,
+  "prevVersionName": "1.1.360",
+  "prevApkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.360.apk",
+  "releaseNotes": "Dizi bölümleri ve filmlerde izlenme durumu eklendi: bitenler yeşil tik, yarım kalanlar turuncu nokta ile işaretleniyor."
 }
