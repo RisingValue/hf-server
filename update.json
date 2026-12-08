@@ -1,9 +1,9 @@
 {
-  "versionCode": 362,
-  "versionName": "1.1.362",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.362.apk",
-  "prevVersionCode": 361,
-  "prevVersionName": "1.1.361",
-  "prevApkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.361.apk",
-  "releaseNotes": "Fire TV kurulumu için paket imzası güçlendirildi ve güncelleme artık sistem kurulum oturumuyla açılıyor."
+  "versionCode": 363,
+  "versionName": "1.1.363",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.363.apk",
+  "prevVersionCode": 362,
+  "prevVersionName": "1.1.362",
+  "prevApkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.362.apk",
+  "releaseNotes": "Favoriye ekleme ve favoriden çıkarma düğmeleri yeşil ve kırmızı renklerle belirginleştirildi."
 }
