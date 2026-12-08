@@ -1,9 +1,9 @@
 {
-  "versionCode": 363,
-  "versionName": "1.1.363",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.363.apk",
-  "prevVersionCode": 362,
-  "prevVersionName": "1.1.362",
-  "prevApkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.362.apk",
-  "releaseNotes": "Favoriye ekleme ve favoriden çıkarma düğmeleri yeşil ve kırmızı renklerle belirginleştirildi."
+  "versionCode": 366,
+  "versionName": "1.1.366",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.366.apk",
+  "prevVersionCode": 365,
+  "prevVersionName": "1.1.365",
+  "prevApkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.365.apk",
+  "releaseNotes": "WorldSports Live satırlarındaki maç numaraları kaldırıldı; canlı maçlar yeşil, biten maçlar kırmızı durum yazısıyla gösteriliyor."
 }
