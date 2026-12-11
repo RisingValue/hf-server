@@ -1,9 +1,9 @@
 {
-  "versionCode": 366,
-  "versionName": "1.1.366",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.366.apk",
-  "prevVersionCode": 365,
-  "prevVersionName": "1.1.365",
-  "prevApkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.365.apk",
-  "releaseNotes": "WorldSports Live satırlarındaki maç numaraları kaldırıldı; canlı maçlar yeşil, biten maçlar kırmızı durum yazısıyla gösteriliyor."
+  "versionCode": 369,
+  "versionName": "1.1.369",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.369.apk",
+  "prevVersionCode": 368,
+  "prevVersionName": "1.1.368",
+  "prevApkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.368.apk",
+  "releaseNotes": "Filmxy filmleri yeni akış biçimine uyarlandı; reklam ve captcha ekranı açılmadan filmler uygulama oynatıcısında başlıyor."
 }
