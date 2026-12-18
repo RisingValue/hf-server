@@ -1,9 +1,9 @@
 {
-  "versionCode": 371,
-  "versionName": "1.1.371",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.371.apk",
-  "prevVersionCode": 370,
-  "prevVersionName": "1.1.370",
-  "prevApkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.370.apk",
-  "releaseNotes": "Canlı Maç Kanalları'na Maçlar ve Kanallar bölümleriyle Btv Server eklendi."
+  "versionCode": 373,
+  "versionName": "1.1.373",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.373.apk",
+  "prevVersionCode": 371,
+  "prevVersionName": "1.1.371",
+  "prevApkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.371.apk",
+  "releaseNotes": "Sıcak Hatunlar ve Muzur Kızlar yayınları düzeltildi; kategoriden geri dönünce liste aynı satırda kalıyor."
 }
