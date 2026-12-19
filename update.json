@@ -1,9 +1,9 @@
 {
-  "versionCode": 374,
-  "versionName": "1.1.374",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.374.apk",
-  "prevVersionCode": 373,
-  "prevVersionName": "1.1.373",
-  "prevApkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.373.apk",
-  "releaseNotes": "Canlı Dizi Server'da Altı Üstü İstanbul dahil yeni bölümlerin oynatıcı bağlantıları düzeltildi."
+  "versionCode": 375,
+  "versionName": "1.1.375",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.375.apk",
+  "prevVersionCode": 374,
+  "prevVersionName": "1.1.374",
+  "prevApkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.374.apk",
+  "releaseNotes": "Sinema Alanı ve Dizi Alanı'na film ve dizi arşiviyle FilmKutusu Server eklendi."
 }
