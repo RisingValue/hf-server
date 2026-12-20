@@ -1,9 +1,9 @@
 {
-  "versionCode": 375,
-  "versionName": "1.1.375",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.375.apk",
-  "prevVersionCode": 374,
-  "prevVersionName": "1.1.374",
-  "prevApkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.374.apk",
-  "releaseNotes": "Sinema Alanı ve Dizi Alanı'na film ve dizi arşiviyle FilmKutusu Server eklendi."
+  "versionCode": 377,
+  "versionName": "1.1.377",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.377.apk",
+  "prevVersionCode": 376,
+  "prevVersionName": "1.1.376",
+  "prevApkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.376.apk",
+  "releaseNotes": "Filmxy dizileri artık Dizi Alanı gibi sezon ve bölüm listesiyle çalışıyor."
 }
