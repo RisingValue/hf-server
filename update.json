@@ -1,9 +1,9 @@
 {
-  "versionCode": 377,
-  "versionName": "1.1.377",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.377.apk",
-  "prevVersionCode": 376,
-  "prevVersionName": "1.1.376",
-  "prevApkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.376.apk",
-  "releaseNotes": "Filmxy dizileri artık Dizi Alanı gibi sezon ve bölüm listesiyle çalışıyor."
+  "versionCode": 382,
+  "versionName": "1.1.382",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.382.apk",
+  "prevVersionCode": 381,
+  "prevVersionName": "1.1.381",
+  "prevApkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.381.apk",
+  "releaseNotes": "Muzur Tivi kanalları artık Player 3 yayın kaynağını kullanıyor; diğer kanalların oynatıcı sırası değişmedi."
 }
