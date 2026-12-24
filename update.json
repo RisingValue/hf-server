@@ -1,9 +1,9 @@
 {
-  "versionCode": 382,
-  "versionName": "1.1.382",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.382.apk",
-  "prevVersionCode": 381,
-  "prevVersionName": "1.1.381",
-  "prevApkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.381.apk",
-  "releaseNotes": "Muzur Tivi kanalları artık Player 3 yayın kaynağını kullanıyor; diğer kanalların oynatıcı sırası değişmedi."
+  "versionCode": 387,
+  "versionName": "1.1.387",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.387.apk",
+  "prevVersionCode": 386,
+  "prevVersionName": "1.1.386",
+  "prevApkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.386.apk",
+  "releaseNotes": "Ana ekrandaki Filmxy kategori adı Kendox olarak güncellendi."
 }
