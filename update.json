@@ -1,9 +1,9 @@
 {
-  "versionCode": 388,
-  "versionName": "1.1.388",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.388.apk",
-  "prevVersionCode": 387,
-  "prevVersionName": "1.1.387",
-  "prevApkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.387.apk",
-  "releaseNotes": "Only ENGLISH kategorisi eklendi; Kendox ve yeni Xendox kaynağı (arama, film, dizi, türler) tek yerde toplandı."
+  "versionCode": 389,
+  "versionName": "1.1.389",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.389.apk",
+  "prevVersionCode": 388,
+  "prevVersionName": "1.1.388",
+  "prevApkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.388.apk",
+  "releaseNotes": "Ayarlar bölümündeki METV uygulama adı M olarak güncellendi."
 }
