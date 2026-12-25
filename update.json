@@ -1,9 +1,9 @@
 {
-  "versionCode": 387,
-  "versionName": "1.1.387",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.387.apk",
-  "prevVersionCode": 386,
-  "prevVersionName": "1.1.386",
-  "prevApkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.386.apk",
-  "releaseNotes": "Ana ekrandaki Filmxy kategori adı Kendox olarak güncellendi."
+  "versionCode": 388,
+  "versionName": "1.1.388",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.388.apk",
+  "prevVersionCode": 387,
+  "prevVersionName": "1.1.387",
+  "prevApkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.387.apk",
+  "releaseNotes": "Only ENGLISH kategorisi eklendi; Kendox ve yeni Xendox kaynağı (arama, film, dizi, türler) tek yerde toplandı."
 }
