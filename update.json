@@ -1,9 +1,9 @@
 {
-  "versionCode": 389,
-  "versionName": "1.1.389",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.389.apk",
-  "prevVersionCode": 388,
-  "prevVersionName": "1.1.388",
-  "prevApkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.388.apk",
-  "releaseNotes": "Ayarlar bölümündeki METV uygulama adı M olarak güncellendi."
+  "versionCode": 390,
+  "versionName": "1.1.390",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.390.apk",
+  "prevVersionCode": 389,
+  "prevVersionName": "1.1.389",
+  "prevApkUrl": "https://cdn.jsdelivr.net/gh/RisingValue/hf-server@main/RVPortal-1.1.389.apk",
+  "releaseNotes": "Telefonun dikey ayarlar ekranında M İndir butonu tekrar görünür hale getirildi."
 }
